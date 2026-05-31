@@ -30,7 +30,7 @@ assisting in medical decision support
 
 📸 Preview
 
-([Add screenshots or demo GIF here](https://www.linkedin.com/posts/ahmed-mostafa-35a320306_radiology-medtech-healthtech-ugcPost-7464734933840879619-z1Xa/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE4AZ_YB7ojiwtHuCDp-zbIHoizB1nVnBD0))
+(https://www.linkedin.com/posts/ahmed-mostafa-35a320306_radiology-medtech-healthtech-ugcPost-7464734933840879619-z1Xa/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE4AZ_YB7ojiwtHuCDp-zbIHoizB1nVnBD0))
 
 🚀 Future Improvements
 DICOM support
